@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delete Account — PromptVault</title>
+  <style>
+    :root {
+      --bg: #0b0b12; --surface: #14141f; --border: #2a2a3d;
+      --text: #f1f5f9; --muted: #94a3b8; --link: #67e8f9;
+      --danger: #f43f5e; --ok: #10b981;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7;
+    }
+    .top {
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, #3b0764 0%, var(--bg) 100%);
+    }
+    .top-inner, .content { max-width: 800px; margin: 0 auto; padding: 28px 20px; }
+    a { color: var(--link); }
+    nav a { color: var(--muted); text-decoration: none; margin-right: 14px; font-size: 0.9rem; }
+    nav a:hover { color: var(--text); }
+    h1 { font-size: 2rem; margin: 12px 0 6px; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.92rem; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; color: #fda4af; }
+    ol, ul { padding-left: 1.2rem; }
+    li { margin: 0.45rem 0; }
+    .box {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px 18px; margin: 18px 0;
+    }
+    .box.warn { border-color: rgba(244, 63, 94, 0.45); background: rgba(244, 63, 94, 0.08); }
+    .box.ok { border-color: rgba(16, 185, 129, 0.4); background: rgba(16, 185, 129, 0.08); }
+    .cta {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--danger);
+      color: white !important;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    code {
+      background: #1e1e2e; padding: 2px 6px; border-radius: 6px; font-size: 0.9em;
+    }
+    footer { border-top: 1px solid var(--border); margin-top: 40px; padding: 24px 20px 48px; color: var(--muted); font-size: 0.9rem; }
+    footer .inner { max-width: 800px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms-and-conditions.html">Terms</a>
+        <a href="account-delete.html">Delete account</a>
+      </nav>
+      <h1>Account Deletion</h1>
+      <p class="updated">PromptVault · Last updated: July 11, 2026</p>
+    </div>
+  </header>
+
+  <main class="content">
+    <p>
+      Google Play and privacy laws require a clear way to request deletion of your account and associated data.
+      This page explains how to delete your <strong>PromptVault</strong> account
+      (Android package <code>com.promptvault.promptvault</code>).
+    </p>
+
+    <div class="box warn">
+      <strong>Warning:</strong> Account deletion is permanent. You will lose cloud-synced favorites,
+      custom prompts stored in your account, referral/wallet balances (if any), and other account-linked data.
+      Store purchases are managed by Google Play / Apple; deleting the app account does not automatically
+      cancel an active subscription — cancel in the store first if needed.
+    </div>
+
+    <h2>1. How to request deletion (recommended)</h2>
+    <ol>
+      <li>Open your email app from the same address you used to sign in to PromptVault (if you signed in).</li>
+      <li>Send an email to
+        <a href="mailto:support@promptvault.app?subject=PromptVault%20Account%20Deletion%20Request">support@promptvault.app</a>
+        <strong>or</strong>
+        <a href="mailto:rakibc1277@gmail.com?subject=PromptVault%20Account%20Deletion%20Request">rakibc1277@gmail.com</a>.
+      </li>
+      <li>Use the subject line: <code>PromptVault Account Deletion Request</code></li>
+      <li>Include in the email body:
+        <ul>
+          <li>Your full name (optional)</li>
+          <li>The email address linked to your PromptVault account</li>
+          <li>Your user ID / UID if you know it (optional)</li>
+          <li>Confirmation text: <em>“Please permanently delete my PromptVault account and associated personal data.”</em></li>
+        </ul>
+      </li>
+      <li>We will verify ownership of the account and process the request.</li>
+    </ol>
+
+    <p>
+      <a class="cta" href="mailto:support@promptvault.app?subject=PromptVault%20Account%20Deletion%20Request&body=Please%20permanently%20delete%20my%20PromptVault%20account%20and%20associated%20personal%20data.%0A%0AAccount%20email%3A%20">
+        Email deletion request
+      </a>
+    </p>
+
+    <h2>2. What we delete</h2>
+    <div class="box ok">
+      Within a reasonable period after verification (typically <strong>within 30 days</strong>), we delete or anonymize:
+      <ul>
+        <li>Account profile data (name, email, UID-linked profile records)</li>
+        <li>Cloud favorites and synced preferences linked to your account</li>
+        <li>Custom prompts stored under your account (if any)</li>
+        <li>Referral / wallet metadata that identifies you (subject to legal/accounting holds)</li>
+        <li>Other personal data we control that is no longer needed</li>
+      </ul>
+    </div>
+
+    <h2>3. What we may retain</h2>
+    <ul>
+      <li>Records required for legal compliance, fraud prevention, tax/accounting, or dispute resolution (kept only as long as necessary)</li>
+      <li>Aggregated / anonymized analytics that no longer identify you</li>
+      <li>Purchase records held by Google Play / Apple (we cannot delete store billing history)</li>
+    </ul>
+
+    <h2>4. Local data on your device</h2>
+    <p>
+      Uninstalling PromptVault removes most local app data from your device.
+      Cloud data remains until you request account deletion as described above.
+    </p>
+
+    <h2>5. Subscriptions</h2>
+    <p>To stop future billing:</p>
+    <ul>
+      <li><strong>Google Play:</strong> Play Store → Profile → Payments &amp; subscriptions → Subscriptions → PromptVault → Cancel</li>
+      <li><strong>Apple:</strong> Settings → Apple ID → Subscriptions → PromptVault → Cancel</li>
+    </ul>
+
+    <h2>6. Response time</h2>
+    <p>
+      We aim to acknowledge requests within <strong>7 business days</strong> and complete deletion within
+      <strong>30 days</strong> of verification, unless a longer period is required by law.
+    </p>
+
+    <h2>7. Contact</h2>
+    <div class="box">
+      Support: <a href="mailto:support@promptvault.app">support@promptvault.app</a><br />
+      Developer: <a href="mailto:rakibc1277@gmail.com">rakibc1277@gmail.com</a><br />
+      App: PromptVault · Package: <code>com.promptvault.promptvault</code>
+    </div>
+
+    <p>
+      Related: <a href="privacy-policy.html">Privacy Policy</a> ·
+      <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+    </p>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <p>© PromptVault · <a href="index.html">Legal home</a></p>
+    </div>
+  </footer>
+</body>
+</html>

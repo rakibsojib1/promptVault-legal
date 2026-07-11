@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="PromptVault — Privacy Policy, Terms, and Account Deletion for the AI Prompt Library app." />
+  <title>PromptVault — Legal &amp; Policies</title>
+  <style>
+    :root {
+      --bg: #09090f;
+      --surface: #14141f;
+      --border: #2a2a3d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #7c3aed;
+      --secondary: #06b6d4;
+      --accent: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(1200px 600px at 10% -10%, #2e1065 0%, transparent 50%),
+                  radial-gradient(900px 500px at 100% 0%, #0e7490 0%, transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 48px 20px 80px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 12px; border-radius: 999px;
+      background: rgba(124, 58, 237, 0.18);
+      border: 1px solid rgba(124, 58, 237, 0.4);
+      color: #c4b5fd; font-size: 12px; font-weight: 700; letter-spacing: 0.04em;
+    }
+    h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: 16px 0 8px; letter-spacing: -0.03em; }
+    .lead { color: var(--muted); font-size: 1.05rem; max-width: 62ch; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 36px;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: rgba(20, 20, 31, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      transition: border-color .2s, transform .2s, box-shadow .2s;
+    }
+    a.card:hover {
+      border-color: rgba(124, 58, 237, 0.55);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 40px rgba(0,0,0,.35);
+    }
+    a.card h2 { margin: 0 0 8px; font-size: 1.1rem; color: #e9d5ff; }
+    a.card p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+    .meta {
+      margin-top: 40px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .meta strong { color: var(--text); }
+    footer {
+      margin-top: 48px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+    }
+    footer a { color: var(--secondary); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">PROMPTVAULT LEGAL</div>
+    <h1>Policies for PromptVault</h1>
+    <p class="lead">
+      Official legal documents for the PromptVault mobile app (AI prompt library).
+      Use these URLs in Google Play Console and the App Store.
+    </p>
+
+    <div class="grid">
+      <a class="card" href="privacy-policy.html">
+        <h2>Privacy Policy</h2>
+        <p>How we collect, use, store, and protect user data.</p>
+      </a>
+      <a class="card" href="terms-and-conditions.html">
+        <h2>Terms &amp; Conditions</h2>
+        <p>Rules for using PromptVault, subscriptions, and content.</p>
+      </a>
+      <a class="card" href="account-delete.html">
+        <h2>Delete Account</h2>
+        <p>How to request permanent deletion of your account and data.</p>
+      </a>
+    </div>
+
+    <div class="meta">
+      <p><strong>App name:</strong> PromptVault</p>
+      <p><strong>Package ID:</strong> com.promptvault.promptvault</p>
+      <p><strong>Support:</strong> <a href="mailto:support@promptvault.app" style="color:var(--secondary)">support@promptvault.app</a></p>
+      <p><strong>Developer contact:</strong> <a href="mailto:rakibc1277@gmail.com" style="color:var(--secondary)">rakibc1277@gmail.com</a></p>
+    </div>
+
+    <footer>
+      <p>© <span id="y"></span> PromptVault. All rights reserved.</p>
+      <p>
+        <a href="privacy-policy.html">Privacy</a> ·
+        <a href="terms-and-conditions.html">Terms</a> ·
+        <a href="account-delete.html">Account deletion</a>
+      </p>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
